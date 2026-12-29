@@ -346,6 +346,7 @@ the Claude plugin, every entry is namespaced as `ma:<skill>`; for example,
 | `copywriting` | Write clear, persuasive marketing and product copy | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) |
 | `deploy` | Prepare, deploy, verify, and diagnose Laravel + Nuxt on Laravel Cloud | Original |
 | `end2end` | Plan and run browser-based user-flow tests | Original |
+| `fresh-eyes-loop` | Run a fast, local-first iterative fresh-eyes review, fix, and E2E convergence loop | Original |
 | `laravel-best-practices` | Apply Laravel 13 architecture, security, data, and testing patterns | [Laravel Boost](https://github.com/laravel/boost) |
 | `migrate-project` | Plan a behavior-preserving migration into adopted components | [TomFit Agent Ecosystem](https://github.com/TomFitAG/tomfit-agents) |
 | `nitro` | Guide Nitro server routes, storage, caching, and deployment | [antfu/skills](https://github.com/antfu/skills) |
